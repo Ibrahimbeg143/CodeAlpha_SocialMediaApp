@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SocialApp</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Auth Section -->
+  <div id="auth-section">
+    <div class="auth-box">
+      <h1>🌐 SocialApp</h1>
+
+      <div id="login-form">
+        <h2>Login</h2>
+        <input type="email" id="login-email" placeholder="Email" />
+        <input type="password" id="login-password" placeholder="Password" />
+        <button onclick="login()">Login</button>
+        <p>No account? <span onclick="showRegister()">Register</span></p>
+      </div>
+
+      <div id="register-form" style="display:none">
+        <h2>Register</h2>
+        <input type="text" id="reg-username" placeholder="Username" />
+        <input type="email" id="reg-email" placeholder="Email" />
+        <input type="password" id="reg-password" placeholder="Password" />
+        <button onclick="register()">Register</button>
+        <p>Have account? <span onclick="showLogin()">Login</span></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main App -->
+  <div id="app-section" style="display:none">
+    <nav>
+      <h1>🌐 SocialApp</h1>
+      <span id="nav-username"></span>
+      <button onclick="logout()">Logout</button>
+    </nav>
+
+    <div class="container">
+      <!-- Create Post -->
+      <div class="create-post">
+        <textarea id="post-text" placeholder="What's on your mind?"></textarea>
+        <button onclick="createPost()">Post</button>
+      </div>
+
+      <!-- Posts Feed -->
+      <div id="posts-feed"></div>
+    </div>
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
